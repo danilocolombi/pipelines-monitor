@@ -1,21 +1,18 @@
 {
     "compilerOptions": {
-      "charset": "utf8",
       "experimentalDecorators": true,
-      "module": "amd",
+      "module": "commonjs",
       "moduleResolution": "node",
       "noImplicitAny": true,
       "noImplicitThis": true,
       "strict": true,
-      "target": "es5",
+      "target": "es2017",
       "rootDir": "src/",
       "outDir": "dist/",
       "jsx": "react",
       "lib": [
-        "es5",
-        "es6",
-        "dom",
-        "es2015.promise"
+        "es2017",
+        "dom"
       ],
       "types": [
         "react",
@@ -30,10 +27,9 @@
       "forceConsistentCasingInFileNames": true,
       "resolveJsonModule": true,
       "isolatedModules": false,
-      "noEmit": false,
+      "noEmit": false
     },
     "include": [
       "src"
     ]
   }
-  

@@ -1,6 +1,6 @@
 import { CommonServiceIds, getClient, IProjectPageService } from "azure-devops-extension-api";
 import * as SDK from "azure-devops-extension-sdk";
-import { CoreRestClient } from "azure-devops-extension-api/Core/CoreClient";
+import { CoreRestClient } from "azure-devops-extension-api/Core";
 export async function getCurrentProjectName(): Promise<string> {
   const pps = await SDK.getService<IProjectPageService>(
     CommonServiceIds.ProjectPageService

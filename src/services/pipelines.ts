@@ -1,6 +1,5 @@
 import { getClient } from "azure-devops-extension-api";
-import { PipelinesRestClient } from "azure-devops-extension-api/Pipelines/PipelinesClient";
-import { Pipeline } from "azure-devops-extension-api/Pipelines/Pipelines";
+import { Pipeline, PipelinesRestClient } from "azure-devops-extension-api/Pipelines";
 import {
   Build,
   BuildRestClient,
