@@ -1,3 +1,9 @@
+
+
+Smart IQ,Two actifitas secnificant teori and praktek,Good jobs,carier,Pleaning goals
+
+,!£
+
 # Pipelines Monitor
 
 **Pipelines Monitor**: A Azure DevOps extension designed to deliver insightful analytics on pipeline executions across your organization. Seamlessly integrating as a widget, it enhances your Azure DevOps Dashboard by providing a breakdown of your pipelines.
